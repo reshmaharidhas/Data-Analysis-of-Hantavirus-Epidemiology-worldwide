@@ -28,6 +28,9 @@ https://www.kaggle.com/code/reshmaharidhas/hantavirus-epidemiology-eda/notebook
 - Python
 - Numpy
 
+## Visualizations
+![](plots/correlation_heatmap_of_clinical_factors.png)
+![](plots/comparison_of_correlation_heatmaps_of_hantavirus_affected_countries_china_usa_sweden_argentina.png)
 
 ## License💻
 MIT
